@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="count-me">
+        <p class="count-me"></p>
+    </div>
+    <div class="count-me"></div>
+    <div class="count-me"></div>
+    <div class="count-me"></div>
+    <div class="count-me"></div>
+    <div class="count-me"></div>
+    <div class="count-me"></div>
+    <div class="count-me"></div>
+
+    <div class="count-me"></div>
+    <span id="total-count"></span>
+    <script>
+        // 9. Count Class Elements
+        // Count how many elements have the class 'count-me' and display the number in a span with a specific id.
+        
+        let elements = document.querySelectorAll("*");
+        let count = 0;
+        let arr = Array.from(elements)
+        console.log(arr);
+        for(let i = 0; i < arr.length; i++){
+            if(arr[i].classList.contains("count-me")){
+                console.log("hello")
+                count++;
+            }
+        }
+        document.getElementById("total-count").innerHTML = count;
+
+    </script>
+</body>
+
+</html>

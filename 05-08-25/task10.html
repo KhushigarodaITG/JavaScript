@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Ek <a> tag banao jiska default href="#" ho. JavaScript se jab user uspe 
+    click kare, toh page scroll na ho aur us link ka text "Link Clicked!" ban jaye. -->
+    <a href="#" id="id1" onclick="changeText()">read more</a>
+    <script>
+        let anchor = document.getElementById("id1");
+        function changeText(){
+                anchor.innerHTML = "Link Clicked!";
+        }
+
+    </script>
+</body>
+</html>

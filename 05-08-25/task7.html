@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- Ek button banao jisse click karne par kisi p tag ka font-size 16px se 24px ho jaye aur font-weight bold ho jaye.
+ -->
+    <p id="para">i love JavaScript.</p>
+    <button onclick="changeProperty()">click me</button>
+    <script>
+        let p = document.getElementById("para");
+        function changeProperty() {
+            if(p.style.fontSize == "16px"){
+                p.style.fontSize = "24px";
+                p.style.fontWeight = "Bold";
+            } else{
+                p.style.fontSize = "16px";
+                p.style.fontWeight = "400";
+            }
+        }
+    </script>
+</body>
+
+</html>

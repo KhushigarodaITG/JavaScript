@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .box {
+        border: 2px solid black;
+        height: 50px;
+        width: 50px;
+    }
+
+    .container {
+        display: flex;
+        gap: 10px;
+    }
+</style>
+
+<body>
+    <div class="container">
+        <div class="box" id="box1">A</div>
+        <div class="box" id="box2">B</div>
+        <div class="box" id="box3">C</div>
+        <button onclick="swapElements()">click me</button>
+    </div>
+    <script>
+        let a = document.getElementById("box1");
+        let b = document.getElementById("box2");
+        let c = document.getElementById("box3");
+        function swapElements() { 
+            let temp = a.innerHTML;
+            a.innerHTML = c.innerHTML;
+            c.innerHTML = b.innerHTML;
+            b.innerHTML = temp;
+        }
+
+
+
+    </script>
+</body>
+
+</html>

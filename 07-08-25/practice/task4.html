@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- Double Click se Font Size Badhayein
+    Ek text element ho jo double-click karne par uska font size bada ho jaye. -->
+    <p id="para">I'm Paragraph</p>
+</body>
+<script>
+     let para = document.getElementById("para");
+     para.addEventListener("dblclick", function() {
+        para.style.fontSize = "30px";
+     })
+</script>
+   
+</html>

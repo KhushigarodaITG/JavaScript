@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            border: 2px solid black;
+            width: 300px;
+            height: 300px;
+            justify-content: center;
+            margin: auto;
+            max-width: 1600px;
+            background-image: linear-gradient(to right, red, orange, yellow, green, blue, indigo, violet);
+            border-radius: 50%;
+            aspect-ratio: 1/1;
+        }
+        button {
+            background-image: linear-gradient(to right, red, orange, yellow, green, blue, indigo, violet);
+            border-radius: 5px;
+            border: none;
+            padding: 10px;
+        }
+         /* button:hover {
+            background-image: linear-gradient(to right, red, orange, yellow, green, blue, indigo, violet);
+            color: black;
+         } */
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1 id="timer">00:00:00</h1>
+        <div class="btnDiv">
+            <button id="start">Start timer</button>
+            <button id="stop">Stop timer</button>
+            <button id="reset">Reset timer</button>
+        </div>
+    </div>
+    <script>
+        let second = 0;
+        let interval = null;
+        let showtimer = document.getElementById("timer");
+        let startbtn = document.getElementById("start");
+        let stopbtn = document.getElementById("stop");
+        let resetbtn = document.getElementById("reset");
+
+        function formatedtime(sec) {
+            let mins = Math.floor(sec / 60);
+            sec = second % 60;
+            let hour = Math.floor(mins / 60);
+            let formatedmins = mins < 10 ? '0' + mins : '' + mins;
+            let formatedsec = sec < 10 ? '0' + sec : '' + sec;
+            let formatedhours = hour < 10 ? '0' + hour : '' + hour;
+            return `${formatedhours}:${formatedmins}:${formatedsec}`;
+        }
+        function startInterval() {
+            if (interval) return;
+            interval = setInterval(() => {
+                second++;
+                updateShowTimer();
+            }, 1000);
+        }
+        function updateShowTimer() {
+            showtimer.innerText = formatedtime(second);
+        }
+        function stopInterval() {
+            clearInterval(interval);
+            interval = null;
+        }
+        function resetInterval() {
+            stopInterval();
+            second = 0;
+            updateShowTimer();
+        }
+        startbtn.addEventListener("click", startInterval);
+        stopbtn.addEventListener("click", stopInterval);
+        resetbtn.addEventListener("click", resetInterval);
+        document.addEventListener("keydown", function (event) {
+            if (event.key === 's' || event.key === 'S') {
+                startInterval();
+            } else if (event.key === 't' || event.key === 'T') {
+                stopInterval();
+            } else if (event.key === 'r' || event.key === 'R') {
+                resetInterval();
+            }
+        })
+
+    </script>
+</body>
+
+</html>

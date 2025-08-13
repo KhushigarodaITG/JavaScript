@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="input" placeholder="enteer your email">
+    <button id="subbtn">Submit</button>
+    <p id="para"></p>
+    <script>
+        let submitbtn = document.getElementById("subbtn");
+
+        function validEmail(email){
+            if(email.includes(" ")){
+                return false;
+            }
+            let index = email.indexOf("@");
+            let count = email.split("@").length - 1;
+            if(count !== 1){
+                return false;
+            }
+            let position = email.indexOf("@");
+            if(position < 1){
+                return false;
+            }
+            let domainpart = email.substring(position + 1);
+            if(!domainpart.includes(".")){
+                return false;
+            }
+            if(domainpart.startsWith(".")){
+                return false;   
+            }
+            let lastdot =domainpart.lastIndexOf(".");
+            let extension = domainpart.substring(lastdot + 1);
+            if(extension.length < 2 || extension.length > 6){
+                return false;
+            }
+            let domainName = domainpart.substring(0, lastdot);
+            if(domainName.length < 1){
+                return false;
+            }
+            return true;
+        }
+        function checkEmail(){
+            let email = document.getElementById("input").value.trim();
+            let para = document.getElementById("para");
+            if(validEmail(email)){
+                para.textContent = "valid email";
+            }
+            else{
+                para.textContent = "invalid email";
+            }
+        }
+        submitbtn.addEventListener("click" , checkEmail);
+    </script>
+</body>
+</html>

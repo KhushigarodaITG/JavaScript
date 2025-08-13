@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- Form Submit Hone Par Alert Dikhao
+    Ek simple form banao jisme naam input ho. Submit karne pe alert aaye: "Hello [naam]!" -->
+    <form action="">
+        <label>Name</label>
+        <input type="text" id="input">
+        <button id="btn">submit</button>
+    </form>
+    <script>
+        let input = document.getElementById("input");
+        let btn = document.getElementById("btn");
+        btn.addEventListener("click", function(){
+            alert("Hello ${input.value}!");
+        })
+    </script>
+</body>
+
+</html>

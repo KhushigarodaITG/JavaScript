@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+//  🔶 Question 7: BMI Calculator
+//  Ek person object lo jisme name, weight (kg), aur height (meter) ho.
+//  BMI calculate karo: weight / (height * height)
+//  If-else se check karo:
+// < 18.5 → "Underweight"
+// 18.5–24.9 → "Normal"
+// 25–29.9 → "Overweight"
+// ≥ 30 → "Obese"
+let person = {
+    name : "Rohan",
+    weight : 48,
+    height : 1.5
+}
+let bmi = person.weight / (person.height * person.height);
+if(bmi < 18.5){
+    console.log(`Underweight ${bmi}`);
+}
+else if(bmi >= 18.5 && bmi <= 24.9){
+    console.log(`Normal ${bmi}`);
+}
+else if(bmi >= 25 && bmi <= 29.9){
+    console.log(`Overweight ${bmi}`);
+}
+else{
+    console.log(`Obese ${bmi}`);
+}
+    </script>
+</body>
+</html>

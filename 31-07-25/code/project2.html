@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .active {
+            background-color: burlywood;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 500px;
+            height: 500px;
+            margin: auto;
+        }
+
+        .de-active {
+            /* background-color: burlywood;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 500px;
+            height: 500px; 
+            margin: auto;*/
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+    <section class="outer-section">
+        <div class="active" id="Login">
+            <h1>Login</h1>
+            <input type="text" placeholder="your name">
+            <input type="email" placeholder="email">
+            <button>LOGIN</button>
+            <button onclick="signup()">Sign up</button>
+        </div>
+        <!-- sign-up page -->
+        <div class="de-active" id="Signup">
+            <h1>Signup</h1>
+            <input type="text" placeholder="your name">
+            <input type="email" placeholder="email">
+            <button onclick="login()">LOGIN</button>
+            <button>Sign up</button>
+        </div>
+    </section>
+    <script>
+        const Login = document.querySelector("#Login");
+        const Signup = document.querySelector("#Signup");
+
+        function login() {
+            Login.setAttribute("class", "active");
+            Signup.setAttribute("class", "de-active");
+        }
+        function signup() {
+            Signup.setAttribute("class", "active");
+            Login.setAttribute("class", "de-active");
+        }
+    </script>
+
+</body>
+
+</html>

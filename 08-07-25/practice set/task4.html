@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+// 🔶 Question 4: Character Counter
+//  Given a string stored in a variable, count the number of vowels in it using a loop.
+//  Print total vowels.
+let count = 0;
+let mystring = prompt('Enter your string Here: ');
+
+// Loop the string
+for (let i = 0; i < mystring.length; i++) {
+    let char = mystring[i].toLowerCase();
+    if (char === 'a' || char === 'e' || char === 'i' || char === 'o' || char === 'u') {
+        count++;
+    }
+}
+console.log(`Total vowels in the string: ${count}`);
+    </script>
+</body>
+</html>

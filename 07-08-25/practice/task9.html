@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #box{
+            height: 200px;
+            width: 200px;
+            border: 2px solid black;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Dropdown Select Change Detect Karo
+    Ek dropdown ho (jaise color choose karna), aur selection change hone par usi color se ek
+    box ka background change ho
+    jaye. -->
+    <label>Choose a color:</label>
+    <select id="dropdown">
+        <option>select</option>
+        <option value="yellow">Yellow</option>
+        <option value="red">Red</option>
+        <option value="brown">Brown</option>
+        <option value="pink">Pink</option>
+        <option value="blue">Blue</option>
+        <option value="black">Black</option>
+    </select>
+    <div id="box">
+        <p>i am box</p>
+    </div>
+    <script>
+        let dropdown = document.getElementById("dropdown");
+        let box = document.getElementById("box");
+
+        dropdown.addEventListener("change", function(){
+            let color = dropdown.value;
+            box.style.backgroundColor = color;
+        })
+    </script>
+</body>
+
+</html>

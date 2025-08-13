@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            display: flex;
+            border: 2px solid grey;
+            width: 13pc;
+            justify-content: center;
+
+        }
+
+        input#myinput {
+            outline: none;
+            border: none;
+        }
+
+        #id1 {
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Ek password input field aur ek eye icon (image ya emoji) banao. Eye par click karne par password field type="text" aur wapas type="password" ho jaye (toggle effect).
+ -->
+    <div class="container">
+        <input type="password" id="myinput"><span id="id1">&#x1F441</span>
+    </div>
+
+    <script>
+        let input = document.getElementById("myinput");
+        let eye = document.getElementById("id1");
+        eye.addEventListener("click", function () {
+            if (input.type === "password") {
+                input.type = "text";
+            } else {
+                input.type = "password";
+            }
+        })
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        product ={
+            productName : "Watch",
+            price : 4000
+        }
+        if(product.price > 10000){
+            let discount = (product.price * 20)/ 100;
+            let final_price = product.price - discount;
+            console.log(`your final price is ${final_price}`);
+        }
+        else if(product.price < 10000 && product.price > 5000){
+            let discount = (product.price * 10)/ 100;
+            let final_price = product.price - discount;
+            console.log(`your final price is ${final_price}`);
+        }
+        if(product.price < 5000){
+            let discount = "no discount"
+            console.log(`your final price is ${product.price} and ${discount}`);
+        }
+    </script>
+</body>
+</html>

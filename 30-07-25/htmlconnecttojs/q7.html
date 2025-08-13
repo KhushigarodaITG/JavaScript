@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <input type="text" id="id1" value="khushi">
+    <p id="id2"></p>
+    <button onclick="solve()">click me</button>
+    <script>
+        // 7. Copy Input Value to a Paragraph
+        // Select an input and a paragraph using their ids, then copy the input’s value and set it as the paragraph’s text.
+        let input = document.getElementById("id1");
+        let p = document.getElementById("id2");
+        function solve() {
+            p.innerText = input.value;
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- 4. Attribute Ko Remove Karna
+Description: removeAttribute() ka use karke ek button se disabled attribute hatao jab wo click ho.
+ -->
+    <button id="id1" disabled>click me</button>
+    <button onclick="removeDisabledAttribute()">click me2</button>
+    <script>
+        function removeDisabledAttribute() {
+            let btn = document.getElementById("id1");
+            btn.removeAttribute("disabled");
+        }
+    </script>
+</body>
+
+</html>

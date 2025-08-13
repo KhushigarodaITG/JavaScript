@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="gallery">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUsbmTZu_uMrmJ0z--CrG-o1UIXytu1OCizQ&s"
+            class="cls" onclick="selectImg(this) ">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR786RiLVTG_Bunold5nVVHbAYfbgdLbvgGECioMmQyM0OrODg7YMMPFJnUaQElurAnsuE&usqp=CAU"
+            class="cls" onclick="selectImg(this)">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9YYh5Fk1u9VsWWr1MhkyQeOzeNbtnnMO96g&s"
+            class="cls" onclick="selectImg(this)">
+    </div>
+    <img src="" id="id1" width="300px" height="200px">
+    <script>
+        function selectImg(changeImg) {
+            let a = changeImg.getAttribute("src");
+            let b = document.getElementById("id1");
+            b.setAttribute("src", a);
+        }
+    </script>
+</body>
+
+</html>

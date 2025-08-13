@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<!-- Task 4: Remove Event Listener
+Goal: Button click hone ke baad uska event listener remove karna hai.
+Steps:
+Ek button banao jiska label ho "Click Me".
+Jab button click ho, ek alert show karo "Button Clicked!".
+Click hone ke baad us button ka click event listener remove kar do taaki button phir se click na ho sake. -->
+<button id="mybtn">click me</button>
+    <script>
+        let button = document.getElementById("mybtn");
+        function clickbtn(){
+            alert("Button Clicked");
+            button.removeEventListener("click", clickbtn);
+        }
+        button.addEventListener("click", clickbtn);
+
+    </script>
+</body>
+</html>

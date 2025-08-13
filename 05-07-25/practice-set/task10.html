@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        electricity_bill = {
+            name : "manish",
+            unit_consumed : 300 
+        }
+        if(electricity_bill.unit_consumed <= 100){
+            let total = electricity_bill.unit_consumed * 5;
+            console.log(`you have to pay ${total}`);
+        }
+        else if(electricity_bill.unit_consumed > 100 && electricity_bill.unit_consumed <= 300){
+            let total = electricity_bill.unit_consumed * 7;
+            console.log(`you have to pay ${total}`);
+        }
+        else if(electricity_bill.unit_consumed > 300){
+            let total = electricity_bill.unit_consumed * 10;
+            console.log(`you have to pay ${total}`);
+        }
+    </script>
+</body>
+</html>

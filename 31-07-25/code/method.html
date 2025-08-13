@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+        <nav class="navbar">
+            <ul class="ul">
+                <li>home</li>
+                <li>home</li>
+                <li>home</li>
+                <li>about</li>
+                <li>cntact</li>
+            </ul>
+        </nav>
+    </div>
+    <div class="box1" id="box2">
+        <span class="sp1" id="child"></span>
+    </div>
+    <script>
+        const ele = document.querySelector(".ul");
+        const navbar = document.querySelector(".navbar");
+        // ele.outerHTML = `<input type="text">`;
+        // console.log(ele.innerHTML);
+        // console.log(ele.innerHTML);
+        // console.log(ele.outerHTML);
+        // console.log(navbar.innerHTML);
+        // console.log(navbar.outerHTML);
+        let a = ele.getAttribute("class");
+        console.log(a);
+        let b = ele.hasAttribute("class");
+        console.log(b);
+        let c = ele.setAttribute("class", " ");
+        console.log(c);
+        let d = navbar.removeAttribute("");
+        console.log(d);
+        
+        // ele.Attribute("class");
+
+
+
+
+    </script>
+</body>
+</html>

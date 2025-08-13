@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- 1:image ka src Change Karna
+Description: setAttribute() ka use kar ke ek image ke src attribute ko change karo kisi specific id wale element ke liye.
+Example: Button click par image ka source naya URL set karo. -->
+    <img src="https://media.tenor.com/qgrHA6RFg4EAAAAM/electric-fan-wind.gif" id="fan">
+    <button onclick="switchFan()">click me</button>
+    <script>
+        let fan = document.querySelector("#fan");
+        let on = "https://media.tenor.com/qgrHA6RFg4EAAAAM/electric-fan-wind.gif"
+        let off = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyMz7znl38M5t_dMtaQorKlEdTqTgIkw7qHg&s"
+        function switchFan() {
+            if (fan.src == on) {
+                fan.src = off;
+            } else {
+                fan.src = on;
+            }
+        }
+    </script>
+</body>
+
+</html>

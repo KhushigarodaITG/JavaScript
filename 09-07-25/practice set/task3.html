@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        /*✅ Question 3: Find the First String in an Array
+        You are given an array with mixed data types.
+         Use a while loop to find and print the first element that is a string.
+         Stop the loop once the first string is found.*/
+        let i = 0;
+        // let length = +prompt("Enter the length of an array: ");
+        // let array = [];
+        let array = [12, "khush", "roshni", null, undefined];
+        // for (let i = 0; i < length; i++) {
+        //     let arr = prompt('Enter element in array Here: ');
+        //     array.push(arr);
+        // }
+        while (i < array.length) {
+            if (typeof array[i] === typeof array[""]) {
+                console.log(`${array[""]}`);
+                break;
+            }
+            i++;
+        }
+        console.log(array);
+
+        // for (let i = 0; i < length; i++) {
+        //     if ((typeof arr[i]) === (typeof "")) {
+        //         console.log(`your first string is ${arr[i]}`);
+        //     }
+        // }
+    </script>
+</body>
+
+</html>

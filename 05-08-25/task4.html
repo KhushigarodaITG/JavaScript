@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Ek text input aur ek button banao. Jab user kuch likhe aur button click kare, toh neeche ek <p> tag mein woh text show ho. Har baar purana text overwrite ho.
+ -->
+        <input type="text" id="myinput">
+        <p id="para"></p>
+        <button onclick="changeText()">click me</button>
+    <script>
+    let myinput = document.getElementById("myinput");
+    let p = document.getElementById("para");
+    function changeText(){
+        p.textContent = myinput.value;
+    }
+    </script>
+</body>
+</html>

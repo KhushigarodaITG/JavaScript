@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // Q1 Create 3 objects. Each object should have these properties: 
+        // name, age, salary, education
+
+        // Then calculate and print:
+        // 1. The average age of all 3 people
+        // 2. The total salary of all 3 people
+        let personal_info1 = {
+           name : "Ramesh",
+           age : 19,
+           salary : 10000,
+           education : "12th pass"
+           }
+        let personal_info2 = {
+        name : "Suresh",
+        age : 20,
+        salary : 10000,
+        education : "12th pass"
+            }
+        let personal_info3 = {
+             name : "Mahesh",
+              age : 21,
+             salary : 10000,
+              education : "12th pass"
+                }
+        const average_age = (personal_info1.age + personal_info2.age + personal_info3.age) / 3;
+        const total_salary = personal_info1.salary + personal_info2.salary + personal_info3.salary;
+
+        console.log(
+        `average_age: ${average_age},
+        average_salary: ${total_salary}`
+        )
+    </script>
+    
+</body>
+</html>

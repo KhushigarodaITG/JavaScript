@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box {
+            height: 300px;
+            width: 300px;
+            border: 2px solid red;
+            position: relative;
+        }
+
+        .random-button {
+            width: 30px;
+            border-radius: 50%;
+            aspect-ratio: 1/1;
+            border: 2px solid blue;
+            background-color: blue;
+            /* display: none; */
+            position: absolute;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Click The Circle Game</h1>
+    <button class="startbtn" id="btn1">start game</button>
+    <p id="score">score : 0</p>
+    <p id="time">time left : 0</p>
+    <div class="box">
+        <button class="random-button" id="btn2" onclick="countScore()"></button>
+    </div>
+    <script>
+        let position = document.getElementById("");
+        // setInterval(() => {
+        let btn1 = document.getElementById("btn1");
+        let score = document.getElementById("score");
+        let time = document.getElementById("time");
+        let stopScore = document.getElementById("btn2");
+        let count = 0;
+        let endingTime = 30;
+        btn1.addEventListener("click", function () {
+            // setInterval(() => {
+            function changePosition() {
+                let interval = setInterval(() => {
+                    let position = document.getElementsByClassName("random-button");
+                    position[0].style.left = `${getRandomPixel()}px`;
+                    position[0].style.top = `${getRandomPixel()}px`;
+                    position[0].style.right = `${getRandomPixel()}px`;
+                    position[0].style.bottom = `${getRandomPixel()}px`;
+                    endingTime--;
+                    time.innerHTML = `time-left: ${endingTime}`;
+
+                }, 1000);
+                setTimeout(() => {
+                    clearInterval(interval);
+                    alert("your time is over");
+                    stopScore.style.display = "none";
+                }, 30000);
+            }
+            console.log(changePosition());
+            // }, 30000);
+        })
+        function getRandomPixel() {
+            let min = 0, max = 200;
+            let val = Math.random();
+            let randomValue = Math.floor((val * (max - min)) + min);
+            return randomValue;
+        }
+        function countScore() {
+            count++;
+            score.innerHTML = `score : ${count}`;
+        }
+
+    </script>
+</body>
+
+</html>

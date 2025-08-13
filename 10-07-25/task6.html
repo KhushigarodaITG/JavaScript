@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // Using a while loop, loop through numbers starting from 10 
+        // and stop when you find the first prime number greater than 10.
+        let n = 11;
+        let i = 2;
+        // for(let i = 2; i<num-1; i++){
+        //     if(num % i == 0){
+        //         console.log("yes");
+        //     }else{
+        //         console.log("no"); 
+        //     }
+
+        // }
+        function checkerprime(n){
+            if(n == 1 || n==0){
+                return false;
+            }
+            
+        }
+        let count = 0;
+        while (i < n) {
+            if (n % i == 0 && count == 0) {
+                count++;
+                console.log(`${n} is divisible by ${i}`);
+            }
+            else {
+            } console.log(`${n} is not divisible by ${i}`);
+            i++;
+        }
+        console.log("count: ",count);
+        
+    </script>
+</body>
+
+</html>

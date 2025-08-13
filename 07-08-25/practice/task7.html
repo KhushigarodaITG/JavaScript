@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .zoom {
+            transition: transform 0.3s ease-in;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Image Hover Zoom Effect (CSS + JS)
+    Ek image ho, aur mouse le jaane par JS se uska size 1.2x zoom ho jaye. -->
+    <img src="https://www.baltimoremagazine.com/wp-content/uploads/2019/10/the-lion-king2.jpg" height="" width="50%" class="zoom" id="zoomImg">
+    <script>
+        let zoomed = document.getElementById("zoomImg");
+        zoomed.addEventListener("mouseover", function(){
+            zoomed.style.transform = "scale(1.2)";
+        });
+        zoomed.addEventListener("mouseout", function(){
+            zoomed.style.transform = "scale(1)";
+        })
+
+    </script>
+</body>
+
+</html>

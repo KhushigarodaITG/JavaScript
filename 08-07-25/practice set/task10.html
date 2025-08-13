@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        //  🔶 Question 10: Factorial Finder
+        //  Ek number lo (jaise 5).
+        //  Loop ka use karke uska factorial calculate karo (5! = 5×4×3×2×1 = 120).
+        //  Result print karo.
+        let fact = 1;
+        let mynumber = prompt("enter a number : ");
+        mynum = Number(mynumber);
+        // console.log((Number.isNaN(mynum)))
+        if (!Number.isNaN(mynum)) {
+            for (let i = 1; i <= mynumber; i++) {
+                fact *= i;
+            }
+            console.log(`the factorial of ${mynumber} is ${fact}`);
+        }
+        else {
+            console.log("you have entered a wrong number");
+        }
+    </script>
+</body>
+
+</html>

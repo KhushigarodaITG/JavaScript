@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            background-color: pink;
+            height: 500px;
+            width: 500px;
+        }
+
+        .active {
+            background-color: black;
+            color: white;
+            height: 500px;
+            width: 500px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laboriosam facere fugiat, sequi exercitationem
+            accusamus asperiores, ipsa, id praesentium odit quasi voluptatum numquam porro cupiditate dolore. Labore
+            nostrum quae pariatur praesentium.</p>
+    </div>
+    <button onclick="darkModeOn()">click me</button>
+    <script>
+        let n = document.querySelector(".container");
+        function darkModeOn() {
+            let c;
+            if (n.getAttribute("class") == "container") {
+                c = n.setAttribute("class", "active");
+                console.log(c);
+            } else {
+                c = n.setAttribute("class", "container");
+                console.log(c);
+            }
+        }
+    </script>
+</body>
+
+</html>

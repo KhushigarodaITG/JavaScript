@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // want to make 10th marksheet
+
+        //  Subjects  -      total  - passing-marks - other
+        // hindi  -          100    -     32 -        71 - dist /supply
+        // english  -        50     -     18          35 - 
+        //maths -            100    -     39          85
+        //science -          100    -     41          81
+        //socialScience -    100    -     29          55
+        //sanskrit -         50     -     20          30
+
+        // Agar 2 main fail hai to supply 
+        // Agar 3 or 3 se jyda me fail to fail
+        // Agar 40 se kam - 3rd division
+        // Agar 40 - 59.99 - second division
+        // Agar 60 - 75 - 1st division
+        // Agar 75 se jyda - A+ division
+        function marks(subject, total) {
+            let marks_obtained;
+            while (true) {
+                let input = prompt(`enter the marks of ${subject} (from 0 to ${total})`);
+                marks_obtained = Number(input);
+                if (input === "" || input === null) {
+                    alert("Input cannot be empty. Please enter a valid number.");
+                } else if (isNaN(marks_obtained)) {
+                    alert("you are entering the wrong marks.");
+                } else if (marks_obtained < 0 || marks_obtained > `${total}`) {
+                    alert("you are entering the wrong marks.");
+                } else {
+                    break;
+                }
+            }
+            return Math.floor(marks_obtained);
+        }
+        let result = [
+            { subject: "hindi", total: 100, passing_marks: 32, marks_obtained: null },
+            { subject: "english", total: 50, passing_marks: 18, marks_obtained: null },
+            { subject: "maths", total: 100, passing_marks: 39, marks_obtained: null },
+            { subject: "science", total: 100, passing_marks: 41, marks_obtained: null },
+            { subject: "social-science", total: 100, passing_marks: 29, marks_obtained: null },
+            { subject: "sanskrit", total: 50, passing_marks: 20, marks_obtained: null }
+        ];
+        for (let i = 0; i < result.length; i++) {
+            result[i].marks_obtained = marks(result[i].subject, result[i].total);
+        }
+        let supply_count = 0;
+        // percentage
+        let totalObtained = 0;
+        let totalmarks = 0;
+        let isfail = false;
+        for (let i = 0; i < result.length; i++) {
+            totalObtained += result[i].marks_obtained;
+            totalmarks += result[i].total;
+            if (result[i].marks_obtained < result[i].passing_marks) {
+                isfail = true;
+            }
+        }
+        const percentage = (totalObtained / totalmarks) * 100;
+        // hindi
+        if (result[0].marks_obtained < 32 && result[0].marks_obtained >= 0) {
+            supply_count++;
+            console.log("hindi: supply");
+        }
+        else if (result[0].marks_obtained >= 71 && result[0].marks_obtained <= 100) {
+            console.log("hindi: distn");
+        } else {
+            console.log("hindi: ");
+        }
+
+        // english
+        // if (result[1].marks_obtained >= 0 && typeof result[1].marks_obtained === "Number" && result[1].marks_obtained <= 50) {
+        if (result[1].marks_obtained > 50) {
+            console.log("english: error");
+        }
+        else if (result[1].marks_obtained < 18 && result[1].marks_obtained >= 0) {
+            supply_count++;
+            console.log("english : supply");
+        }
+        else if (result[1].marks_obtained >= 35 && result[1].marks_obtained <= 50) {
+            console.log("english : distn");
+        }
+        else {
+            console.log("english: ");
+        }
+        // } else {
+        //     alert(`you are entering wrong marks in ${result[1].subject}`);
+        // }
+
+        // maths
+        if (result[2].marks_obtained < 39 && result[2].marks_obtained >= 0) {
+            supply_count++;
+            console.log("maths : supply");
+        }
+        else if (result[2].marks_obtained >= 85 && result[2].marks_obtained <= 100) {
+            console.log("maths : distn");
+        } else {
+            console.log("maths: ");
+        }
+        // science
+        if (result[3].marks_obtained < 41 && result[3].marks_obtained >= 0) {
+            supply_count++;
+            console.log("science : supply");
+        }
+        else if (result[3].marks_obtained >= 81 && result[3].marks_obtained <= 100) {
+            console.log("science : distn");
+        } else {
+            console.log("science: ");
+        }
+        // social-science
+        if (result[4].marks_obtained < 29 && result[4].marks_obtained >= 0) {
+            supply_count++;
+            console.log("social-science : supply");
+        }
+        else if (result[4].marks_obtained >= 55 && result[4].marks_obtained <= 100) {
+            console.log("social-science : distn");
+        } else {
+            console.log("social-science: ");
+        }
+        // sanskrit
+        // if (result[5].marks_obtained >= 0 && typeof result[5].marks_obtained === "Number" && result[5].marks_obtained <= 50  ){
+        if (result[5].marks_obtained > 50) {
+            console.log("sanskrit: error");
+        }
+        else if (result[5].marks_obtained < 20 && result[5].marks_obtained >= 0) {
+            supply_count++;
+            console.log("sanskrit : supply");
+        } else if
+            (result[5].marks_obtained >= 30 && result[5].marks_obtained <= 50) {
+            console.log("sanskrit : distn");
+        }
+        else {
+            console.log("sanskrit: ");
+        }
+        //  } else {
+        //     alert(`you are entering wrong marks in ${result[5].subject}`);
+        // }
+        // division
+        let division = "";
+        if (percentage < 40) {
+            division = "3rd";
+        }
+        else if (percentage >= 40 && percentage <= 59.99) {
+            division = "2nd";
+        }
+        else if (percentage >= 60 && percentage < 75) {
+            division = "1st";
+        }
+        else if (percentage >= 75 && percentage <= 100) {
+            division = "A+";
+        }
+        // supply
+        let final_result = "";
+        if (supply_count > 2) {
+            final_result = "fail";
+        }else if(supply_count == 2){
+             final_result = "Supplymentary";
+        } 
+        else {
+            final_result = "pass";
+        }
+        // final result
+        '\n', console.log("10th class marksheet");
+        for (let i = 0; i < result.length; i++) {
+            console.log(`${result[i].subject}: ${result[i].marks_obtained}/${result[i].total};`)
+        }
+        '\n',
+            '\n',
+            console.log(`Total Marks: ${totalObtained}/${totalmarks}`);
+        console.log(`Percentage: ${percentage.toFixed(2)}%`);
+        console.log(`Division: ${division}`);
+        console.log(`Final-result: ${final_result}`);
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        //  🔶 Question 8: Multiple of 3 or 5
+        //  Ek number lo.
+        //  Check karo:
+        //         3 se divisible → "Fizz"
+        //         5 se divisible → "Buzz"
+        // Dono se divisible → "FizzBuzz"
+        // Nahin to wahi number print karo
+        let number = prompt("enter a number : ");
+        if (number % 3 == 0 && number % 5 == 0) {
+            console.log("FizzBuzz");
+        }
+        else if (number % 5 == 0) {
+            console.log("Buzz");
+        }
+        else if (number % 3 == 0) {
+            console.log("Fizz");
+        }
+        else {
+            console.log(`${number} is not divisible by 3 & 5.`);
+        }
+
+    </script>
+</body>
+
+</html>

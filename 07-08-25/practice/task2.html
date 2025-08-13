@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #box{
+            height: 200px;
+            width: 200px;
+            background: red;
+        }
+    </style>
+</head>
+<body>
+    <!-- Mouse Over se Background Color Badlo
+ Ek div par mouse le jaane par uska background color change ho jaye, aur mouse hatate hi wapas original ho jaye. -->
+ <div id="box">
+ </div>
+<script>
+let div = document.getElementById("box");
+div.addEventListener("mouseover", function(event){
+    div.style.backgroundColor = "black";
+});
+div.addEventListener("mouseout", function(){
+    div.style.backgroundColor = "red";
+});
+</script>
+</body>
+</html>

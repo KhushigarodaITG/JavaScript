@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Ek page banao jisme 5 buttons ho (Button 1 to 5). Jab user kisi bhi button par click kare, us button ka text "Clicked!" ho jaye aur background color green ho jaye — sirf usi button ka.
+ -->
+    <div class="container">
+        <button class="btn" onclick="changeProperty()">click me</button>
+        <button class="btn" onclick="changeProperty()">click me</button>
+        <button class="btn" onclick="changeProperty()">click me</button>
+        <button class="btn" onclick="changeProperty()">click me</button>
+        <button class="btn" onclick="changeProperty()">click me</button>
+    </div>
+    <script>
+        let mybtn = document.getElementsByClassName("btn");
+        let arr = Array.from(mybtn);
+        for(let i = 0; i < arr.length; i++){
+            mybtn[i].addEventListener("click", function(event){
+                event.target.innerHTML = "Clicked";
+                event.target.style.backgroundColor = "green";
+            });
+        }
+
+    </script>
+</body>
+</html>

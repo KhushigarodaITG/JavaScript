@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <input type="checkbox" value="checked me" id="changeback">
+    <script>
+        let checkbox = document.getElementById("changeback");
+        checkbox.addEventListener("change", function () {
+            if (checkbox.checked) {
+                document.body.style.backgroundColor = "red";
+            } else {
+                document.body.style.backgroundColor = "green";
+            }
+        })
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            background-color: black;
+            height: 500px;
+            width: 500px;
+            align-items: center;
+        }
+        .box p, .box span{
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <p>I am <span id="typer"></span></p>
+    </div>
+    <script>
+        const names = [
+            "engineer",
+            "coder",
+            "designer"
+        ];
+        const typer = document.getElementById("typer");
+        let i = 0;
+        let n = names.length;
+        setInterval(() => {
+            let words = names[i];
+            let j = 0;
+            const value = setInterval(() => {
+                if(j < n){
+                    typer.innerText = typer.innerText.slice(0, -1);
+                    typer.innerText += word[j] +"|";
+                    typer.innerText += '|';
+                } else {
+                    stopinterval();
+                } 
+                j++;
+            }, 100);
+            function stopinterval(){
+                clearInterval(value);
+            }
+            i++;
+            i = i % n;
+            typer.innerText = "";
+        }, 2000);
+    </script>
+</body>
+</html>

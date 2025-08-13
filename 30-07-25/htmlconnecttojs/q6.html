@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box {
+            width: 100px;
+            height: 100px;
+            border: 2px solid black;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box"></div>
+    <div class="box"></div>
+    <div class="box"></div>
+    <div class="box"></div>
+    <div class="box"></div>
+
+    <button onclick="changeBg()">click me</button>
+    <script>
+        // 6. Change Background of Multiple Boxes
+        // Select all elements with class 'box' and change their background color to yellow.
+        let boxes = document.querySelectorAll(".box");
+        let bgcolor = boxes[i].style.background;
+        function changeBg() {
+            for (let i = 0; i < boxes.length; i++) {
+                boxes[i].style.background = "red"
+             }
+        }
+
+    </script>
+</body>
+
+</html>

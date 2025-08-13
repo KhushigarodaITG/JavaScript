@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>DOM Filtering & Traversal Flowchart</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f8fb;
+      display: flex;
+      justify-content: center;
+      padding: 40px;
+    }
+    .flowchart {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .box {
+      background-color: #cce5ff;
+      border: 2px solid #3399ff;
+      border-radius: 8px;
+      padding: 16px 24px;
+      margin: 12px;
+      width: 280px;
+      text-align: center;
+      font-weight: bold;
+      position: relative;
+    }
+    .arrow {
+      width: 2px;
+      height: 30px;
+      background: #333;
+      margin: -6px 0;
+    }
+    .double {
+      display: flex;
+      justify-content: space-between;
+      width: 600px;
+    }
+    .small {
+      width: 250px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="flowchart" id="flowchart">
+  <div class="box">Start: DOM Access</div>
+  <div class="arrow"></div>
+
+  <div class="box">DOM Traversal<br><small>(parent, children, siblings)</small></div>
+  <div class="arrow"></div>
+
+  <div class="double">
+    <div class="box small">Filtering (Vanilla JS)<br><small>Array.from().filter()</small></div>
+    <div class="box small">Filtering (jQuery)<br><small>.filter(), .not(), .has()</small></div>
+  </div>
+  <div class="arrow"></div>
+
+  <div class="box">.find() vs .filter()<br><small>.find(): Descendants<br>.filter(): Current Set</small></div>
+  <div class="arrow"></div>
+
+  <div class="box">Use Cases<br><small>- Filter by class<br>- Filter by ID<br>- Toggle visibility</small></div>
+  <div class="arrow"></div>
+
+  <div class="box">Performance Tips<br><small>- Avoid reflows<br>- Use display toggle</small></div>
+  <div class="arrow"></div>
+
+  <div class="box">End</div>
+</div>
+
+</body>
+</html>

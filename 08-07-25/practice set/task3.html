@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+// 🔶 Question 3: Odd or Even Counter
+//  Create an array of numbers.
+//  Use a loop to count how many are even and how many are odd.
+//  Print both counts.
+let counteven = 0;
+let countodd = 0;
+let length = +prompt("Enter the length of an array: ");
+let numbers = [];
+for (let j = 0; j < length; j++) {
+    let num = +prompt('Enter Number Here');
+    numbers.push(num); 
+}
+
+// Count even and odd
+for (let i = 0; i < numbers.length; i++) {
+    if (numbers[i] % 2 === 0) {
+        counteven++;
+    } else {
+        countodd++;
+    }
+}
+console.log(`Count of even numbers is ${counteven} & count of odd numbers is ${countodd}`);
+    </script>
+</body>
+</html>

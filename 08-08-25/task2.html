@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- Task 2: Interval for Color Change
+Goal: Tumhe page ka background color har 1 second ke baad change karna hai.
+Steps:
+setInterval use karo aur har 1 second ke interval par page ka background color randomly change karo.
+Is change ko 10 seconds tak run karo aur fir clearInterval se stop kar do. -->
+
+    <script>
+        function getRandomColorValue() {
+            let min = 0, max = 255;
+            let val = Math.random();
+            let randomValue = Math.floor((val * (max - min)) + min);
+            return randomValue;
+        }
+        function changeBg() {
+            const ele = document.body;
+            let color = ele.style.background;
+           let value = setInterval(() => {
+                let first = getRandomColorValue();
+                let second = getRandomColorValue();
+                let third = getRandomColorValue();
+                let randomColor = `rgb(${first},${second},${third})`
+                ele.style.background = randomColor;
+            }, 1000);
+            setTimeout(() => {
+                clearInterval(value);
+            }, 10000);
+        }
+
+        changeBg();
+
+    </script>
+
+</body>
+
+</html>

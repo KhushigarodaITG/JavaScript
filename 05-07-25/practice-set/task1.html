@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        student = {
+            math : 23,
+            english : 23,
+            science : 56,
+        }
+        const avg_marks = (student.math + student.english + student.science)/3;
+        if (avg_marks >90 && avg_marks<100){
+            let grade = "A+";
+            console.log(`your grade is ${grade} grade and average marks is ${avg_marks}`);
+        }
+        else if (avg_marks >80 && avg_marks<89){
+            let grade = "A";
+            console.log(`your grade is ${grade} grade and average marks is ${avg_marks}`);
+        }
+        else if (avg_marks >70 && avg_marks<79){
+            let grade = "B";
+            console.log(`your grade is ${grade} grade and average marks is ${avg_marks}`);
+        }
+        else if (avg_marks >60 && avg_marks<69){
+            let grade = "C";
+            console.log(`your grade is ${grade} grade and average marks is ${avg_marks}`);
+        }
+        else{
+            let grade = "fail";
+            console.log(`your are ${grade} and average marks is ${avg_marks}`);
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            text-decoration: none;
+        }
+
+        .page-width {
+            margin: auto;
+            max-width: 1600px;
+        }
+
+        .todolist-main {
+            height: 500px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 3pc;
+            background-image: linear-gradient(45deg, black, transparent);
+        }
+
+        .todolist-heading h1 {
+            font-size: 40px;
+            line-height: 100%;
+            color: #432352;
+        }
+
+        .todolist-output {
+            background: white;
+            height: 20px;
+            width: 25%;
+            padding: 15px;
+            border: 2px solid #432352;
+            border-radius: 10px;
+        }
+
+        input#input {
+            outline: none;
+            border: 2px solid #432352;
+            padding: 15px 30px;
+            border-radius: 10px;
+        }
+
+        button.btn {
+            font-size: 14px;
+            padding: 10px;
+            background: #320347;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .button-outer-div {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1pc;
+        }
+
+        .button-outer-div {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1pc;
+        }
+    </style>
+</head>
+
+<body>
+    <section class="todolist-wrapper">
+        <div class="page-width">
+            <div class="todolist-main">
+                <div class="todolist-heading">
+                    <h1>Text Manipulation Web Tool.</h1>
+                </div>
+                <p class="todolist-output" id="myoutput">
+                </p>
+                <div class="todolist-input">
+                    <input type="text" id="input" placeholder="Type some text">
+                </div>
+                <div class="button-outer-div">
+                    <div class="button-inner-div1">
+                        <button class="btn" onclick="forBold()">For Bold</button>
+                        <button class="btn" onclick="foritalic()">For Italic</button>
+                        <button class="btn" onclick="foruppercase()">For Uppercase</button>
+                    </div>
+                    <div class="button-inner-div1">
+                        <button class="btn" onclick="forlowercase()">For Lowercase</button>
+                        <button class="btn" onclick="changeColor()">Change Text Color</button>
+                        <button class="btn" onclick="capitalizeWords()">For capitalize 1st letter capital</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        let input = document.getElementById("input");
+        let output = document.getElementById("myoutput");
+        let button = document.querySelectorAll("button");
+        let myValue = input.value;
+        output.innerHTML = myValue;
+       
+        function forBold() {
+            if (output.style.fontWeight === "normal") {
+                output.style.fontWeight = "bold";
+            } else {
+                output.style.fontWeight = "normal";
+            }
+        }
+        function foritalic() {
+            if (output.style.fontStyle === "normal") {
+                output.style.fontStyle = "italic";
+            } else {
+                output.style.fontStyle = "normal";
+            }
+
+        }
+        function foruppercase() {
+            if (output.style.textTransform === "lowercase") {
+                output.style.textTransform = "uppercase";
+            } else {
+                output.style.textTransform = "lowercase"
+            }
+        }
+        function forlowercase() {
+            if (output.style.textTransform === "uppercase") {
+                output.style.textTransform = "lowercase";
+            } else {
+                output.style.textTransform = "uppercase";
+            }
+        }
+        function changeColor() {
+            if (output.style.color === "black") {
+                output.style.color = "#432352";
+            } else {
+                output.style.color = "black"
+            }
+        }
+        function capitalizeWords() {
+            let isCapitalized = false;
+            let originalText = "";
+            if (!isCapitalized) {
+                originalText = myValue;         
+                let capitalized = input.value.split(' ')
+                    .map(word => word.charAt(0).toUpperCase() + word.slice(1).toLowerCase()).join(' ');
+                output.innerText = capitalized;
+                isCapitalized = true;
+            } else {
+                output.innerText = originalText;
+                isCapitalized = false;
+            }
+            myValue = "";
+        };
+
+
+    </script>
+</body>
+
+</html>

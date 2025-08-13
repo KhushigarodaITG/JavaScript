@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="pincode" placeholder="enter pincode">
+    <button id="subbtn">submit</button>
+    <p id="checkpara"></p>
+    <script>
+        let checkpara = document.getElementById("checkpara");
+        function validPincode(pincode){
+            if(pincode.length !== 6){
+                return false;
+            } 
+            for(let i = 0; i < pincode.length; i++){
+                if(pincode[i] < '0' && pincode[i] > '9'){
+                    return false;
+                }
+            }
+            if(pincode[0] === '0'){
+                return false;
+            }
+            return true;
+        }
+        function checkpincode(){
+            let pincode = document.getElementById("pincode").value.trim();
+            if(validPincode(pincode)){
+                checkpara.textContent = "valid pincode";
+            }
+            else {
+                checkpara.textContent = "invalid Pincode";
+            }
+        } 
+        subbtn.addEventListener("click", checkpincode);
+    </script>
+</body>
+</html>

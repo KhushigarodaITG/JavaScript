@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            text-decoration: none;
+        }
+
+        .page-width {
+            margin: auto;
+            max-width: 1600px;
+        }
+
+
+        .main-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5pc;
+        }
+
+        .main-header h1 a {
+            color: rgb(43, 41, 40);
+            font-size: 40px;
+            font-family: "Winky Rough", sans-serif;
+        }
+
+        .main-header span i {
+            font-size: 24px;
+        }
+
+        .banner-inner-image-with-content {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 78vh;
+        }
+
+        .banner-with-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+
+        .banner-with-content h1 {
+            font-size: 44px;
+            font-weight: 600;
+        }
+
+        p.paragraph {
+            text-align: center;
+            line-height: 26px;
+        }
+
+        .banner-button {
+            padding-top: 13px;
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+
+        .primary-button {
+            background: #278a85;
+            padding: 10px 36px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .secondary-button {
+            background: white;
+            padding: 10px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .secondary-button:hover {
+            background: #278a85;
+            color: white;
+        }
+
+        .heading {
+            font-family: 'Poppins';
+        }
+
+        .padding {
+            padding: 4rem;
+        }
+
+        .grid-items {
+            padding: 2rem 0;
+        }
+
+        .list-style {
+            list-style: none;
+            text-align: center;
+        }
+
+        .primary-color {
+            color: white;
+        }
+
+        .secondary-color {
+            color: rgba(63, 67, 74, 1);
+        }
+
+        .flex-items {
+            display: flex;
+        }
+
+        .primary-font-size {
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .secondary-font-size {
+            font-size: 16px;
+            font-weight: 500;
+        }
+
+        section.footer-wrapper {
+            background: yellow;
+            padding: 10px;
+        }
+
+        .footer-inner {
+            position: relative;
+        }
+
+        div#pop-up p {
+            color: white;
+            font-size: 34px;
+            font-family: serif;
+        }
+
+        .popup {
+            border: 2px solid white;
+            background: content-box;
+            padding: 10px 29px;
+            font-size: 15px;
+            border-radius: 7px;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="pop-up" data-welcome="Welcome, to our website." class="popup page-width">
+        <p>Welcome to our Website</p>
+        <button>close</button>
+    </div>
+    <section class="wrapper">
+        <div class="page-width">
+            <div class="main-header">
+                <h1><a href="#" id="id7">My Website</a></h1>
+                <span><i class="fa-solid fa-circle-half-stroke" id="id1" onclick="darkmode()"
+                        style="cursor: pointer"></i></span>
+            </div>
+        </div>
+    </section>
+    <section class="banner-wrapper" id="id4">
+        <div class="banner-inner page-width">
+            <div class="banner-inner-image-with-content">
+                <div class="banner-with-content-wrapper">
+                    <div class="banner-column-with-content page-width">
+                        <div class="banner-with-content flex-items">
+                            <h1 id="id2">The Prompt Engineer <span style="color: brown;">Akshay Singh</span></h1>
+                            <div class="box">
+                                <p style="font-size: 25px;" id="typerpara">I am <span id="typer"></span></p>
+                            </div>
+                            <p id="id3">Lorem Ipsum is
+                                simply dummy text of the printing and typesetting industry.<br>
+                                Lorem Ipsum has been the industry's standard dummy text ever...
+                            </p>
+                            <div class="banner-button">
+                                <a href="#" class="primary-button primary-color secondary-font-size">Shop Now
+                                </a>
+                                <a href="#" class="secondary-button secondary-color secondary-font-size">Explore Now
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="footer-wrapper">
+        <div class="footer page-width">
+            <div class="footer-inner">
+                <p>© 2024 Copyrights by Gaviasthemes. All Rights Reserved</p>
+            </div>
+        </div>
+    </section>
+    <script>
+        let toggle = document.getElementById("id1");
+        let heading = document.getElementById("id2");
+        let para = document.getElementById("id3");
+        let typerpara = document.getElementById("typerpara");
+        const bg = document.querySelector(".banner-inner-image-with-content");
+        bg.style.background = "rgb(184, 211, 214)"
+        function darkmode() {
+            if (bg.style.background == "rgb(184, 211, 214)") {
+                bg.style.background = "black";
+                heading.style.color = "white";
+                para.style.color = "white";
+                typerpara.style.color = "white";
+
+            } else {
+                bg.style.backgroundColor = "rgb(184, 211, 214)";
+                heading.style.color = "black";
+                para.style.color = "black";
+                typerpara.style.color = "black";
+            }
+        }
+        window.onload = function popup() {
+            let pop_up = document.getElementById("pop-up");
+            let text = pop_up.getAttribute("data-welcome");
+            setTimeout(() => {
+                pop_up.style.display = "block";
+            }, 2000);
+            let typer = document.getElementById("typer");
+            let names = ["engineer", "designer", "coder"];
+            let i = 0;
+            let n = names.length;
+            setInterval(() => {
+                let word = names[i];
+                let j = 0;
+                const value = setInterval(() => {
+                    if (j < word.length) {
+                        typer.innerText = typer.innerText.slice(0, -1);
+                        typer.innerText += word[j] + '|';
+                    } else {
+                        stopinterval();
+                    }
+                    function stopinterval() {
+                        clearInterval(value);
+                    }
+                    j++;
+                }, 100);
+                i++;
+                i = i % n;
+                typer.innerText = "";
+            }, 2000);
+
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="container">
+        name: <input type="text" id="username" placeholder="Enter your name">
+        <button id="sbmtbtn" onclick="checkName()">Submit</button>
+        <p id="checkpara"></p>
+    </div>
+    <script>
+        // 1. Name Validation
+        // Write a function to validate a user's name. The name should contain only 
+        // alphabetic characters (a–z or A–Z) and spaces, and it must be at least 2 characters long.
+
+
+        let submitbtn = document.getElementById("sbmtbtn");
+        function validname(name) {
+            console.log(name.length)
+            if (name.length < 2) {
+                return false;
+            }
+            for (let i = 0; i < name.length; i++) {
+                let char = name[i];
+                let code = char.charCodeAt(0);
+                let isupper = (code >= 65 && code <= 90);
+                let islower = (code >= 97 && code <= 122);
+                let isspace = (code === 32);
+                if (!isupper && !islower && !isspace) {
+                    return false;
+                }
+            }
+            return true;
+        }
+        function checkName() {
+            let name = document.getElementById("username").value.trim();
+            let checkvalid = document.getElementById("checkpara");
+            if (validname(name)) {
+                checkvalid.textContent = "valid name";
+            } else {
+                if(name === ''){
+                return alert("your input field is empty");
+            }
+                checkvalid.textContent = "not a valid name";
+            }
+        }
+
+    </script>
+</body>
+
+</html>

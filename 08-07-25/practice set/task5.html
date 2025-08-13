@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        //  🔶 Question 5: Password Strength Checker
+        //  Ek object banao jisme username aur password ho.
+        //  Password ki length check karke print karo:
+        // Agar length < 6 ho → "Weak"
+        // 6–10 ho → "Medium"
+        // 10 se zyada ho → "Strong"
+        let user_info = {
+            username: "khushi",
+            password: "123abc"
+        }
+        if (user_info.password.length < 6) {
+            console.log("Password is Weak.");
+        } else if (user_info.password >= 6 && user_info.password <= 10) {
+            console.log("Password is Medium.");
+        } else {
+            console.log("Password is Strong.");
+        }
+    </script>
+</body>
+
+</html>

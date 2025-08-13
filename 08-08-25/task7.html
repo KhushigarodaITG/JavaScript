@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Task 7: Dynamic Event Listener (Event Delegation)
+Goal: Dynamically added buttons par event listener apply karna hai.
+Steps:
+Ek div container create karo, aur us container mein addEventListener use karte hue har naye button par click event add karo.
+Jab bhi user naye button pe click kare, ek message show ho "Button {button index} clicked!" (index of button). -->
+<div id="container">
+    <!-- Buttons dynamically yaha add honge -->
+</div>
+
+<button id="addBtn">Add New Button</button>
+
+<script>
+    let container = document.getElementById("container");
+    let addBtn = document.getElementById("addBtn");
+    let count = 0;
+
+    container.addEventListener("click", function(event) {
+        if (event.target.tagName === "BUTTON") { 
+            let index = event.target.getAttribute("data-index");
+            alert(`Button ${index} clicked!`);
+        }
+    });
+    addBtn.addEventListener("click", function() {
+        count++;
+        let newButton = document.createElement("button");
+        newButton.textContent = `Button ${count}`;
+        newButton.setAttribute("data-index", count); 
+        container.appendChild(newButton);
+    });
+</script>
+
+</body>
+</html>

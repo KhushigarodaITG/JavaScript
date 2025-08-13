@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <input type="text" id="number" placeholder="enter your number">
+    <button onclick="checknumber()">submit</button>
+    <p id="outputpara"></p>
+
+    <script>
+        // 2. Mobile Number Validation
+        // Write a function to validate a mobile number. The number should be exactly 10 digits and should not start with 0.
+        function validnum(number){
+            if(number.length !== 10){
+                return false;
+            }
+            if(number[0] === '0'){
+                return false;
+            }
+            for(let i = 0; i < number.length; i++){
+                let code = number.charCodeAt(i);
+                if(code < 48 || code > 57){
+                    return false;
+                }
+            }
+            return true;
+        }
+        function checknumber(){
+             let number = document.getElementById("number").value.trim();
+             let output = document.getElementById("outputpara");
+            if(validnum(number)){
+                output.textContent = "valid"
+            } else{
+                output.textContent = "invalid"
+            }
+        }
+    </script>
+</body>
+
+</html>

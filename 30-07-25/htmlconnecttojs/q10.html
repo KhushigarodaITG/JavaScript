@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+     <div class="container">
+        <h1 class="text">The JavaScript</h1>
+        <p class="item">It is a programming language.</p>
+        <p class="item">It is a programming language.</p>
+        <p class="item">It is a programming language.</p>
+        <p class="item">It is a programming language.</p>
+    </div>
+    <script>
+        // 10. Style Every Other Element
+        // Select all elements with class 'item', and change the background color of every second one
+        //  (e.g., item 2, item 4, etc.).
+        let ele = document.querySelectorAll(".item");
+         let arr = Array.from(ele);
+         console.log(arr);
+        for(let i = 0; i < arr.length; i++){
+            if(i % 2 == 0){
+                arr[i].style.backgroundColor = 'red';
+            }else{
+                arr[i].style.backgroundColor = 'blue';
+            }
+        }
+    </script>
+</body>
+
+</html>
